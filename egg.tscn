@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dlp4r65lb75bf"]
+
+[ext_resource type="Script" uid="uid://bfp00lv583iwc" path="res://egg.gd" id="1_60cwx"]
+[ext_resource type="Texture2D" uid="uid://cno7c8p28qnwx" path="res://Eggs/Brown Egg.png" id="2_s80rl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(15.000001, 19.333334)
+
+[node name="Egg" type="StaticBody2D" unique_id=2082690078]
+position = Vector2(0, -2)
+input_pickable = true
+script = ExtResource("1_60cwx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1516368494]
+position = Vector2(0, -6)
+texture = ExtResource("2_s80rl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=900952594]
+position = Vector2(0, -7)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MonsterResource" format=3 uid="uid://ct67jap7387vr"]
+
+[ext_resource type="Texture2D" uid="uid://bt0vkpdooofq8" path="res://Eggs/White Egg.png" id="1_yddat"]
+[ext_resource type="Texture2D" uid="uid://dwulboh6rxc0g" path="res://Monster/Blue Cat 1.png" id="2_5s3si"]
+[ext_resource type="Texture2D" uid="uid://d1anmmkitbfw0" path="res://Monster/Blue Cat 3.png" id="3_ok5os"]
+[ext_resource type="Texture2D" uid="uid://t5tam3ge2a4w" path="res://Monster/Blue Cat 2.png" id="4_uyrpo"]
+[ext_resource type="Script" uid="uid://b4i7ttt1llecd" path="res://monster_resource.gd" id="5_wyobm"]
+
+[resource]
+script = ExtResource("5_wyobm")
+eggModel = ExtResource("1_yddat")
+monsterEvole1Model = ExtResource("2_5s3si")
+monsterEvole2Model = ExtResource("4_uyrpo")
+monsterEvole3Model = ExtResource("3_ok5os")
+metadata/_custom_type_script = "uid://b4i7ttt1llecd"

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://xqoiy53m3w3c"]
+
+[ext_resource type="Script" uid="uid://b6iu1216shsc8" path="res://monster.gd" id="1_mrqeg"]
+[ext_resource type="Texture2D" uid="uid://cr5qm4womnust" path="res://Monster/Fire Pig 3.png" id="2_ga5te"]
+[ext_resource type="PackedScene" uid="uid://d0no2yvbu3ha2" path="res://status_bar/status_bar.tscn" id="3_ga5te"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(23, 34)
+
+[node name="Monster" type="CharacterBody2D" unique_id=1655561132]
+script = ExtResource("1_mrqeg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1930501820]
+position = Vector2(0, -16)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_ga5te")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1771448901]
+position = Vector2(0.5, -17)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[node name="StatusBar" parent="." unique_id=358255735 instance=ExtResource("3_ga5te")]
